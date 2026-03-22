@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "ShopVerse",
+    "slug": "shopverse",
+    "version": "4.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F0EEFF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios":     { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "foregroundImage": "./assets/icon.png", "backgroundColor": "#F0EEFF" } },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    }
+  }
+}
